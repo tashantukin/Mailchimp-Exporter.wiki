@@ -1,1 +1,0 @@
-![API key](https://ibb.co/cFCjwGF)
